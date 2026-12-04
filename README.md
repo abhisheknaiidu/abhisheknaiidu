@@ -1,72 +1,68 @@
-### Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+<h2 align="center">Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"></h2>
 
-<a href="https://www.linkedin.com/in/njanirudh/">
-  <img align="left" alt="Anirudh's LinkedIN" width="22px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />
-</a>
-<a href="anijaya9@gmail.com">
-  <img align="left" alt="Anirudh's Gmail" width="22px" src="https://github.com/njanirudh/njanirudh/blob/master/assets/gmail.png" />
-</a>
-<a href="https://www.researchgate.net/profile/Anirudh-N-J">
-  <img align="left" alt="Anirudh's ResearchGate" width="22px" src="https://github.com/njanirudh/njanirudh/blob/master/assets/researchgate.jpg" />
-</a>
-<a href="https://github.com/njanirudh">
-  <img align="left" alt="Anirudh's Github" width="22px" src="https://github.com/njanirudh/njanirudh/blob/master/assets/github.png" />
-</a>
+<p align="center"><b>Anirudh NJ</b> · Software engineer · Robotics · Computer Vision · Deep Learning</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/njanirudh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjEyIiB5PSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMEE2NkMyIj5pbjwvdGV4dD48L3N2Zz4="></a>
+  <a href="mailto:anijaya9@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://www.researchgate.net/profile/Anirudh-N-J"><img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white"></a>
+  <a href="https://www.youtube.com/channel/UCOL8TmVduJxAqtQP3NP-SkQ/featured"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
+  <a href="https://www.flickr.com/photos/190002822@N04/"><img alt="Flickr" src="https://img.shields.io/badge/Flickr-0063DC?style=flat-square&logo=flickr&logoColor=white"></a>
+  <a href="https://open.spotify.com/user/314px6pmz4bi7e2utur3tfu33i5m"><img alt="Spotify" src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=njanirudh&color=1967d2&style=flat-square">
+</p>
 
+---
 
-<a href="https://open.spotify.com/user/314px6pmz4bi7e2utur3tfu33i5m">
-  <img align="left" alt="Anirudh's Spotify" width="22px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/768px-Spotify_logo_without_text.svg.png" />
-</a>
-<a href="https://www.flickr.com/photos/190002822@N04/">
-  <img align="left" alt="Anirudh's Flickr" width="22px" src="https://github.com/njanirudh/njanirudh/blob/master/assets/flikr.png" />
-</a>
-<a href="https://www.youtube.com/channel/UCOL8TmVduJxAqtQP3NP-SkQ/featured">
-  <img align="left" alt="Anirudh's Youtube" height="22px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/YouTube_Logo_2017.svg/768px-YouTube_Logo_2017.svg.png" />
-</a>
+Hi, I am Anirudh. I am a software engineer interested in Software Development and Design, Robotics, Computer Vision, Deep Learning, Reinforcement Learning and everything under the sun :D
 
-![](https://visitor-badge.glitch.me/badge?page_id=njanirudh.njanirudh)
+I have worked extensively on successful research and industrial projects involving Software Design, Deep Learning and classical Computer Vision.
 
-<br />
+### 🤖 Robots in action
 
-Hi, I am Anirudh.    
-I am a software engineer interested in Software Development and Design, Robotics, Computer Vision, Deep Learning, Reinforcement Learning and everything under the sun :D.    
+<table align="center">
+  <tr>
+    <td align="center"><img src="gifs/rl.gif" alt="Robot arm opening a door, trained with deep reinforcement learning in simulation" height="240"></td>
+    <td align="center"><img src="gifs/hsr.gif" alt="Toyota HSR manipulating handles in a domestic environment" height="240"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Deep RL</b> · arm opening a door in simulation</sub></td>
+    <td align="center"><sub><b>Toyota HSR</b> · manipulating handles in a domestic environment</sub></td>
+  </tr>
+</table>
 
-I have worked extensively on successful research and industrial projects involving Software Design, Deep Learning and classical Computer Vision. Checkout few of my personal projects related to 
-**Object Detection (CNN)** : (<a href="https://github.com/njanirudh/Nut-Detector">here</a>), 
-**Semantic Segmentation (CNN)** : (<a href="https://github.com/njanirudh/Geo-Segmentation-Pytorch">here</a>, 
-<a href="https://github.com/njanirudh/coding_task_make-a-model">here</a>)
-**Autoencoders** : (<a href="https://github.com/NJ-2020-thesis/AutoEncoders">here</a>), 
-**Deep Reinforcement Learning** : (<a href="https://github.com/NJ-2020-thesis/PyRep/tree/feature/examples/vmp">here</a>),
-**Aruco Markers** : (<a href="https://github.com/njanirudh/Aruco_Tracker">here</a>, <a href="https://github.com/njanirudh/Augmented-Reality">here</a>), 
+### 🧪 Personal projects
 
-  <img align="left" alt="GIF" src="https://github.com/njanirudh/njanirudh/blob/master/gifs/rl.gif?raw=true" width="300" height="250" />
+| Topic | Projects |
+| --- | --- |
+| Object Detection (CNN) | [Nut-Detector](https://github.com/njanirudh/Nut-Detector) |
+| Semantic Segmentation (CNN) | [Geo-Segmentation-Pytorch](https://github.com/njanirudh/Geo-Segmentation-Pytorch) · [make-a-model](https://github.com/njanirudh/coding_task_make-a-model) |
+| Autoencoders | [AutoEncoders](https://github.com/NJ-2020-thesis/AutoEncoders) |
+| Deep Reinforcement Learning | [PyRep VMP examples](https://github.com/NJ-2020-thesis/PyRep/tree/feature/examples/vmp) |
+| Aruco Markers | [Aruco_Tracker](https://github.com/njanirudh/Aruco_Tracker) · [Augmented-Reality](https://github.com/njanirudh/Augmented-Reality) |
 
-  <img align="right" alt="GIF" src="https://github.com/njanirudh/njanirudh/blob/master/gifs/hsr.gif?raw=true" width="330" height="250" />
+### 🛠️ Toolbox
 
-**Languages:**  
+**Languages**
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" title="C++"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" title="Python"></code>
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Frameworks:**  
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/opencv.png" title="OpenCV"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/dlib.png" title="DLib"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/pytorch.png" title="PyTorch"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/ptl.png" title="Pytorch-Lightning"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/ros.png" title="ROS"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/sb3.png" title="Stable-Baselines3"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/pcl.png" title="PCL"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/qt_logo.png" title="Qt"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/docker.png" title="Docker"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/flask.png" title="Flask"></code>
+**Frameworks**
 
-**Hardware:**  
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/hsr.jpg" title="Toyota HSR"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/kinova.png" title="Kinova 3"></code>
-<code><img height="20" src="https://github.com/njanirudh/njanirudh/blob/master/assets/realsense.jpg" title="Realsense"></code>
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Dlib](https://img.shields.io/badge/Dlib-1967d2?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![PyTorch Lightning](https://img.shields.io/badge/PyTorch_Lightning-792EE5?style=flat-square&logo=lightning&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white)
+![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-1967d2?style=flat-square)
+![PCL](https://img.shields.io/badge/PCL-1967d2?style=flat-square)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
+**Hardware**
 
-
-
-
+<img src="assets/hsr.jpg" alt="Toyota HSR" title="Toyota HSR" height="48">&nbsp;
+<img src="assets/kinova.png" alt="Kinova Gen3" title="Kinova Gen3" height="48">&nbsp;
+<img src="assets/realsense.jpg" alt="Intel RealSense" title="Intel RealSense" height="48">
